@@ -3,6 +3,11 @@
 --     dofile("/path/to/psldm-lock.lua")
 
 -- Lock the session with SUPER + L.
+--
+-- Remove the old binding first. Omarchy binds SUPER + L to "Cycle workspace
+-- layout", and Hyprland runs every binding of a key. Without the unbind, the
+-- key locks the screen and also changes the layout.
+hl.unbind("SUPER + L")
 hl.bind("SUPER + L", hl.dsp.exec_cmd("pgrep -x psldm-lock || psldm-lock"))
 
 -- hypridle can call the same command. Use `lock_cmd` in ~/.config/hypr/

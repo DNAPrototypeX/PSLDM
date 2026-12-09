@@ -48,6 +48,9 @@ That file binds `pgrep -x psldm-lock || psldm-lock`. The guard keeps one
 locker on the screen at a time. Give the same command to `hypridle`, with the
 full path, because an idle daemon often runs with a short PATH.
 
+The file removes the old SUPER + L binding first. Hyprland runs every binding
+of a key, and Omarchy binds SUPER + L to "Cycle workspace layout".
+
 The file also sets `misc.allow_session_lock_restore`. Hyprland needs this
 setting to give the lock to a new locker after a crash.
 

@@ -371,7 +371,8 @@ report() {
     say "Test the locker now:"
     say "  $PREFIX/bin/psldm-lock --preview"
     say ""
-    say "Add this line to ~/.config/hypr/hyprland.lua to lock with SUPER + L:"
+    say "Add these lines to ~/.config/hypr/hyprland.lua to lock with SUPER + L:"
+    say "  hl.unbind(\"SUPER + L\")"
     say "  hl.bind(\"SUPER + L\", hl.dsp.exec_cmd(\"pgrep -x psldm-lock || $PREFIX/bin/psldm-lock\"))"
 
     if [[ "$WITH_GREETER" -eq 1 && "$ENABLE_GREETD" -eq 0 ]]; then
